@@ -1,0 +1,13 @@
+{
+  "name": "close-game-tracker",
+  "version": "1.0.0",
+  "description": "Push notification service for close NBA, NCAAB, NFL, and CFB games",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test-alert": "curl http://localhost:3000/test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
